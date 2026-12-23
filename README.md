@@ -251,8 +251,3 @@ int task15(void) {
 	free(d);
 	return 0;
 }
-    double sum = 0;
-    for (int i = 0; i < PEOPLE; i++)
-        sum += s[i][month - 1];
-    return sum / PEOPLE;
-}
